@@ -3,7 +3,56 @@
     "type": "ecaEventDesc"
   },
   "_entityId": "YNTKwtqc",
-  "customEventDefines": {},
-  "customName": {}
+  "customEventDefines": {
+    "signal_79589982": {
+      "name": "Evt_StartRound",
+      "enitityType": "Component",
+      "typeID": 100018,
+      "propCount": 0,
+      "props": [],
+      "apiTargetV2": "server",
+      "key": "signal_79589982"
+    },
+    "signal_85791947": {
+      "name": "Evt_TriggerReveal",
+      "enitityType": "Component",
+      "typeID": 100019,
+      "propCount": 0,
+      "props": [],
+      "apiTargetV2": "server",
+      "key": "signal_85791947"
+    },
+    "signal_50332639": {
+      "name": "Evt_CheckGameOver",
+      "enitityType": "Component",
+      "typeID": 100020,
+      "propCount": 1,
+      "props": [
+        {
+          "name": "WasDraw",
+          "value": "Bool",
+          "key": 0
+        }
+      ],
+      "apiTargetV2": "server",
+      "key": "signal_50332639"
+    },
+    "signal_77121487": {
+      "name": "Evt_ResetMatch",
+      "enitityType": "Component",
+      "typeID": 100021,
+      "propCount": 0,
+      "props": [],
+      "apiTargetV2": "server",
+      "key": "signal_77121487"
+    }
+  },
+  "customName": {
+    "Evt_StartRound": "signal_79589982",
+    "Evt_TriggerReveal": "signal_85791947",
+    "Evt_CheckGameOver": "signal_50332639",
+    "Evt_ResetMatch": "signal_77121487"
+  },
+  "children": []
 }
-//"{FE:{"v":"0.1.2974255","c":{"FF":4404},"s":100}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}

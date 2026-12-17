@@ -1,0 +1,3226 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "slr",
+        "id": "JHf.RP/_DwB8!z,iGpUR",
+        "x": 0,
+        "y": 0,
+        "extraState": {
+          "X": 0,
+          "L": [
+            1
+          ],
+          "O": [
+            "o"
+          ],
+          "T": "signal_50332639",
+          "OT": "Component"
+        },
+        "fields": {
+          "P1": {
+            "name": "WasDraw",
+            "type": "Bool"
+          }
+        },
+        "next": {
+          "block": {
+            "type": "ife1",
+            "id": "620SB^=nyDKf)|mqlf?K",
+            "extraState": {
+              "X": 2,
+              "CIDS": []
+            },
+            "inputs": {
+              "C": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "7`fhq.^`.lry;qWiohxB",
+                  "extraState": "bool"
+                },
+                "block": {
+                  "type": "opl",
+                  "id": "=XCF:9N[#aWu2ID,ktMT",
+                  "extraState": {
+                    "X": 1
+                  },
+                  "fields": {
+                    "O": "OR"
+                  },
+                  "inputs": {
+                    "V1": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "~0cf2vBKf@zUX5A|hh5n",
+                        "extraState": "bool"
+                      },
+                      "block": {
+                        "type": "opc",
+                        "id": "Z,TH25VOZ54~TclA/+xk",
+                        "fields": {
+                          "O": "GE"
+                        },
+                        "inputs": {
+                          "V1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "4IXYumewoa^w0},KA##s",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "glg",
+                              "id": "OIU-a0C:nmKslSrd}0))",
+                              "fields": {
+                                "P": "P1_Wins:Global"
+                              }
+                            }
+                          },
+                          "V2": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "XkK[6ka67?{hVV4xw+f}",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "glg",
+                              "id": "dE~.wq]A?LU4;e{%KS~_",
+                              "fields": {
+                                "P": "WinTarget:Global"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "V2": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "1x:3x8way:T4geVM*HVe",
+                        "extraState": "bool"
+                      },
+                      "block": {
+                        "type": "opc",
+                        "id": "d6y*lxS6/pin{7ctF){4",
+                        "fields": {
+                          "O": "GE"
+                        },
+                        "inputs": {
+                          "V1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "^$r-xbR|Tv}Ur4/4Vc`y",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "glg",
+                              "id": "y0]`=)v}O{F?VW.-N1$Z",
+                              "fields": {
+                                "P": "P2_Wins:Global"
+                              }
+                            }
+                          },
+                          "V2": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "P+0)6Ry-[3{|/4T|J9,c",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "glg",
+                              "id": "6%^c^S=jZ:kXCo*2p{8O",
+                              "fields": {
+                                "P": "WinTarget:Global"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "D": {
+                "block": {
+                  "type": "gls",
+                  "id": "LrsrS_Gt,#?!k?lX8-6$",
+                  "fields": {
+                    "P": "GameState:Global",
+                    "O": "UK"
+                  },
+                  "inputs": {
+                    "V": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "3`4en~I!eOrOiR{J}EXK",
+                        "extraState": ""
+                      },
+                      "block": {
+                        "type": "ipi",
+                        "id": "?I%3JtrljM#aTSaI^?]N",
+                        "fields": {
+                          "V": 4
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "fca",
+                      "id": "1]_lcXy1Y@u;QPQZA6;O",
+                      "forceDisabled": true,
+                      "extraState": {
+                        "id": "@t.!c8eiEIQ1iW5BM/%#",
+                        "name": "SetVisBoth",
+                        "params": [
+                          {
+                            "id": "a_w1",
+                            "isOut": false,
+                            "name": "wName",
+                            "type": "String"
+                          },
+                          {
+                            "id": "a_v1",
+                            "isOut": false,
+                            "name": "isVis",
+                            "type": "Bool"
+                          }
+                        ],
+                        "returnType": null
+                      },
+                      "fields": {
+                        "T": "W"
+                      },
+                      "inputs": {
+                        "a_w1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "0-R[V%yN,8HZyJHC=~p,",
+                            "extraState": "String"
+                          },
+                          "block": {
+                            "type": "ipt",
+                            "id": "u,3N0l~[_D$#z~Y=TV1A",
+                            "fields": {
+                              "V": "Panel_CenterReveal"
+                            }
+                          }
+                        },
+                        "a_v1": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "h[$biMG*-,mwa;,*V3_7",
+                            "extraState": "Bool"
+                          },
+                          "block": {
+                            "type": "ipb",
+                            "id": "TIcKlv-ymu!6!eH`|t0h",
+                            "fields": {
+                              "V": "F"
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "fca",
+                          "id": "B.E8;u`/8(MW/A|Rxj;P",
+                          "forceDisabled": true,
+                          "extraState": {
+                            "id": "@t.!c8eiEIQ1iW5BM/%#",
+                            "name": "SetVisBoth",
+                            "params": [
+                              {
+                                "id": "a_w1",
+                                "isOut": false,
+                                "name": "wName",
+                                "type": "String"
+                              },
+                              {
+                                "id": "a_v1",
+                                "isOut": false,
+                                "name": "isVis",
+                                "type": "Bool"
+                              }
+                            ],
+                            "returnType": null
+                          },
+                          "fields": {
+                            "T": "W"
+                          },
+                          "inputs": {
+                            "a_w1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "K)|o|TKh4gZ,9+GyU6OH",
+                                "extraState": "String"
+                              },
+                              "block": {
+                                "type": "ipt",
+                                "id": "%BKuNcT^6~?i`V$8@SXf",
+                                "fields": {
+                                  "V": "Panel_BottomControls"
+                                }
+                              }
+                            },
+                            "a_v1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "LYvQ,=zhKdo-{ie62o~~",
+                                "extraState": "Bool"
+                              },
+                              "block": {
+                                "type": "ipb",
+                                "id": "a#^o%+[{B+Y}{q^hr3cu",
+                                "fields": {
+                                  "V": "F"
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "fca",
+                              "id": "{UxCfV$[JPwPVxai|%VB",
+                              "forceDisabled": true,
+                              "extraState": {
+                                "id": "@t.!c8eiEIQ1iW5BM/%#",
+                                "name": "SetVisBoth",
+                                "params": [
+                                  {
+                                    "id": "a_w1",
+                                    "isOut": false,
+                                    "name": "wName",
+                                    "type": "String"
+                                  },
+                                  {
+                                    "id": "a_v1",
+                                    "isOut": false,
+                                    "name": "isVis",
+                                    "type": "Bool"
+                                  }
+                                ],
+                                "returnType": null
+                              },
+                              "fields": {
+                                "T": "W"
+                              },
+                              "inputs": {
+                                "a_w1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "1^yDSma)bv4^uLV|*P_Q",
+                                    "extraState": "String"
+                                  },
+                                  "block": {
+                                    "type": "ipt",
+                                    "id": "(T[H_HyO2-m`s/!fH(h)",
+                                    "fields": {
+                                      "V": "Panel_GameOver"
+                                    }
+                                  }
+                                },
+                                "a_v1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "eAh/vJWdZTm8?{Gds]iQ",
+                                    "extraState": "Bool"
+                                  },
+                                  "block": {
+                                    "type": "ipb",
+                                    "id": "leOr|oX!gIQHDvElPiw[",
+                                    "fields": {
+                                      "V": "T"
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "fca",
+                                  "id": "c^s;}1h`h~v3!,4y`_$w",
+                                  "forceDisabled": true,
+                                  "extraState": {
+                                    "id": "-yh`q(sQ`NF{HERzt8Gm",
+                                    "name": "SetTextBoth",
+                                    "params": [
+                                      {
+                                        "id": "t_w1",
+                                        "isOut": false,
+                                        "name": "wName",
+                                        "type": "String"
+                                      },
+                                      {
+                                        "id": "t_m1",
+                                        "isOut": false,
+                                        "name": "msg",
+                                        "type": "String"
+                                      }
+                                    ],
+                                    "returnType": null
+                                  },
+                                  "fields": {
+                                    "T": "W"
+                                  },
+                                  "inputs": {
+                                    "t_w1": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "~:b%!KHR+5dA63RV1yMu",
+                                        "extraState": "String"
+                                      },
+                                      "block": {
+                                        "type": "ipt",
+                                        "id": "kyU)B]HWw}_^,_8QUliX",
+                                        "fields": {
+                                          "V": "Txt_FinalScore"
+                                        }
+                                      }
+                                    },
+                                    "t_m1": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "Ou7zzf^Iq6aQu#4,r#u4",
+                                        "extraState": "String"
+                                      },
+                                      "block": {
+                                        "type": "ops",
+                                        "id": "EFoEvCQp/I@Hr[NB)dK|",
+                                        "extraState": {
+                                          "X": 2
+                                        },
+                                        "inputs": {
+                                          "P1": {
+                                            "shadow": {
+                                              "type": "tys",
+                                              "id": "uUjRKJqG:b7jX7vAhcMu",
+                                              "extraState": "Object"
+                                            },
+                                            "block": {
+                                              "type": "ipt",
+                                              "id": "Vff9e6S)E4HJuSw3jNi.",
+                                              "fields": {
+                                                "V": "FINAL SCORE  "
+                                              }
+                                            }
+                                          },
+                                          "P2": {
+                                            "shadow": {
+                                              "type": "tys",
+                                              "id": "o,X}/w||JLz#e~{DJF-w",
+                                              "extraState": "Object"
+                                            },
+                                            "block": {
+                                              "type": "ops",
+                                              "id": "1Z{{p!DAI8Kw-j2U59${",
+                                              "extraState": {
+                                                "X": 2
+                                              },
+                                              "inputs": {
+                                                "P1": {
+                                                  "shadow": {
+                                                    "type": "tys",
+                                                    "id": "#VVY5!RX2hUs9.#9w^:=",
+                                                    "extraState": "Object"
+                                                  },
+                                                  "block": {
+                                                    "type": "n2s",
+                                                    "id": "-`+)g:3.fVbA[2~cA[wE",
+                                                    "extraState": {
+                                                      "TO": "G"
+                                                    },
+                                                    "fields": {
+                                                      "TO": "G"
+                                                    },
+                                                    "inputs": {
+                                                      "V": {
+                                                        "shadow": {
+                                                          "type": "ipn",
+                                                          "id": "z3HzW={h|WAeSYEz,D]!",
+                                                          "fields": {
+                                                            "V": "0"
+                                                          }
+                                                        },
+                                                        "block": {
+                                                          "type": "glg",
+                                                          "id": "s?KMB3Rxr/1nNEz@JsDO",
+                                                          "fields": {
+                                                            "P": "P1_Wins:Global"
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "P2": {
+                                                  "shadow": {
+                                                    "type": "tys",
+                                                    "id": "GDOp4$;%@|xqI8/UpR`9",
+                                                    "extraState": "Object"
+                                                  },
+                                                  "block": {
+                                                    "type": "ops",
+                                                    "id": "gaf(G4S=l5Xil21~;[.M",
+                                                    "extraState": {
+                                                      "X": 2
+                                                    },
+                                                    "inputs": {
+                                                      "P1": {
+                                                        "shadow": {
+                                                          "type": "tys",
+                                                          "id": ")`nf9~{IX+W=hr`QfQv9",
+                                                          "extraState": "Object"
+                                                        },
+                                                        "block": {
+                                                          "type": "ipt",
+                                                          "id": "$grH4d?Mnh-s{:4ZVJ^R",
+                                                          "fields": {
+                                                            "V": " : "
+                                                          }
+                                                        }
+                                                      },
+                                                      "P2": {
+                                                        "shadow": {
+                                                          "type": "tys",
+                                                          "id": "[jx~.C{{os^,4]8ATnHF",
+                                                          "extraState": "Object"
+                                                        },
+                                                        "block": {
+                                                          "type": "n2s",
+                                                          "id": "B~*E4+~6=2.SQ5Pq+hs@",
+                                                          "extraState": {
+                                                            "TO": "G"
+                                                          },
+                                                          "fields": {
+                                                            "TO": "G"
+                                                          },
+                                                          "inputs": {
+                                                            "V": {
+                                                              "shadow": {
+                                                                "type": "ipn",
+                                                                "id": "C6Ks4kZqr)v#6gBTx;[D",
+                                                                "fields": {
+                                                                  "V": "0"
+                                                                }
+                                                              },
+                                                              "block": {
+                                                                "type": "glg",
+                                                                "id": "rZv850)BvWb+X-a~Cb[f",
+                                                                "fields": {
+                                                                  "P": "P2_Wins:Global"
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "next": {
+                                    "block": {
+                                      "type": "ife1",
+                                      "id": "$lmmT=i8*ko}0S?7DNSN",
+                                      "extraState": {
+                                        "X": 2,
+                                        "CIDS": []
+                                      },
+                                      "inputs": {
+                                        "C": {
+                                          "shadow": {
+                                            "type": "tys",
+                                            "id": "ty!hH{2qOox=M*G5DM/m",
+                                            "extraState": "bool"
+                                          },
+                                          "block": {
+                                            "type": "opc",
+                                            "id": "[ls1^rr%(laLJMv#GwBX",
+                                            "fields": {
+                                              "O": "GE"
+                                            },
+                                            "inputs": {
+                                              "V1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "B3yk`HH5dR1R{zVTGe*7",
+                                                  "extraState": ""
+                                                },
+                                                "block": {
+                                                  "type": "glg",
+                                                  "id": ":X^k1!@)$Smg[Kw1IR$w",
+                                                  "fields": {
+                                                    "P": "P1_Wins:Global"
+                                                  }
+                                                }
+                                              },
+                                              "V2": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "U,Jx^]SjYD`x6I%B_5/x",
+                                                  "extraState": ""
+                                                },
+                                                "block": {
+                                                  "type": "glg",
+                                                  "id": "jG@M|w0*Q+s.@SAhqF!g",
+                                                  "fields": {
+                                                    "P": "WinTarget:Global"
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "D": {
+                                          "block": {
+                                            "type": "fca",
+                                            "id": "2}-iGis8,J?*S9O,2$N%",
+                                            "forceDisabled": true,
+                                            "extraState": {
+                                              "id": "-yh`q(sQ`NF{HERzt8Gm",
+                                              "name": "SetTextBoth",
+                                              "params": [
+                                                {
+                                                  "id": "t_w1",
+                                                  "isOut": false,
+                                                  "name": "wName",
+                                                  "type": "String"
+                                                },
+                                                {
+                                                  "id": "t_m1",
+                                                  "isOut": false,
+                                                  "name": "msg",
+                                                  "type": "String"
+                                                }
+                                              ],
+                                              "returnType": null
+                                            },
+                                            "fields": {
+                                              "T": "W"
+                                            },
+                                            "inputs": {
+                                              "t_w1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "d*JH44%cgq{u]t#fR=JI",
+                                                  "extraState": "String"
+                                                },
+                                                "block": {
+                                                  "type": "ipt",
+                                                  "id": "i7?iWy{d4C/ZmYWTfq%U",
+                                                  "fields": {
+                                                    "V": "Txt_MatchWinner"
+                                                  }
+                                                }
+                                              },
+                                              "t_m1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "Y^wN4@|}_@jKjltY25u^",
+                                                  "extraState": "String"
+                                                },
+                                                "block": {
+                                                  "type": "ipt",
+                                                  "id": "g56J#9+Mspu:V?~P@720",
+                                                  "fields": {
+                                                    "V": "BLUE TEAM VICTORY!"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "a",
+                                                "id": "dliSMl/_reh@1LfX#5F9",
+                                                "extraState": {
+                                                  "X": 441,
+                                                  "L": [
+                                                    1,
+                                                    2
+                                                  ],
+                                                  "O": [
+                                                    "",
+                                                    ""
+                                                  ],
+                                                  "T": "PlayPlayable",
+                                                  "OT": null
+                                                },
+                                                "inputs": {
+                                                  "P1": {
+                                                    "shadow": {
+                                                      "type": "tys",
+                                                      "id": "qlbK$]Y$BhqNG#y00N{F",
+                                                      "extraState": "PlayableOrListPlayable"
+                                                    },
+                                                    "block": {
+                                                      "type": "pke",
+                                                      "id": "I+@-{nU#[`jGwo[I=WA[",
+                                                      "fields": {
+                                                        "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                                        "E": "SjD2WMLm"
+                                                      }
+                                                    }
+                                                  },
+                                                  "P2": {
+                                                    "shadow": {
+                                                      "type": "ipb",
+                                                      "id": "j?B0TINsT1h.R!J8)x%?",
+                                                      "fields": {
+                                                        "V": "F"
+                                                      }
+                                                    },
+                                                    "block": {
+                                                      "type": "ipb",
+                                                      "id": "Hd=A)zIE*Nv))f7b[9w8",
+                                                      "fields": {
+                                                        "V": "T"
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "next": {
+                                                  "block": {
+                                                    "type": "a",
+                                                    "id": "j%!o,#r{R3[)rp1HMsAK",
+                                                    "extraState": {
+                                                      "X": 441,
+                                                      "L": [
+                                                        1,
+                                                        2
+                                                      ],
+                                                      "O": [
+                                                        "",
+                                                        ""
+                                                      ],
+                                                      "T": "PlayPlayable",
+                                                      "OT": null
+                                                    },
+                                                    "inputs": {
+                                                      "P1": {
+                                                        "shadow": {
+                                                          "type": "tys",
+                                                          "id": "+rEwC/2t?e%XhxYcvg/A",
+                                                          "extraState": "PlayableOrListPlayable"
+                                                        },
+                                                        "block": {
+                                                          "type": "pke",
+                                                          "id": "*}_;Swu8LR0@71dHxHQX",
+                                                          "fields": {
+                                                            "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                                            "E": "UmIFfkOj"
+                                                          }
+                                                        }
+                                                      },
+                                                      "P2": {
+                                                        "shadow": {
+                                                          "type": "ipb",
+                                                          "id": "cQEHws7Rz}bdQ2vt`ht1",
+                                                          "fields": {
+                                                            "V": "F"
+                                                          }
+                                                        },
+                                                        "block": {
+                                                          "type": "ipb",
+                                                          "id": "81Ce+J32@ZOLoSFKSQ!-",
+                                                          "fields": {
+                                                            "V": "T"
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "next": {
+                                                      "block": {
+                                                        "type": "a",
+                                                        "id": "k,o;!*arY`ZlNU96d-}Z",
+                                                        "extraState": {
+                                                          "X": 1086,
+                                                          "L": [
+                                                            1,
+                                                            2
+                                                          ],
+                                                          "O": [
+                                                            "",
+                                                            ""
+                                                          ],
+                                                          "T": "PlayEmote",
+                                                          "OT": null
+                                                        },
+                                                        "inputs": {
+                                                          "P1": {
+                                                            "shadow": {
+                                                              "type": "tys",
+                                                              "id": "O@dGb==bD,cE{;Bf/18Z",
+                                                              "extraState": "PlayerOrNPC"
+                                                            },
+                                                            "block": {
+                                                              "type": "glg",
+                                                              "id": "kDJwaLq+22f|9mb2$UTj",
+                                                              "fields": {
+                                                                "P": "P1_Player:Global"
+                                                              }
+                                                            }
+                                                          },
+                                                          "P2": {
+                                                            "shadow": {
+                                                              "type": "pem",
+                                                              "id": "WuWCM-=-JY?urkXSm[,7",
+                                                              "fields": {
+                                                                "V": ""
+                                                              }
+                                                            },
+                                                            "block": {
+                                                              "type": "pem",
+                                                              "id": "7,..w-hR|^90D%{w~#TY",
+                                                              "fields": {
+                                                                "V": "Emote_909000127"
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "D_else": {
+                                          "block": {
+                                            "type": "fca",
+                                            "id": "}OORxPGK-IEn%I^m3}eh",
+                                            "forceDisabled": true,
+                                            "extraState": {
+                                              "id": "-yh`q(sQ`NF{HERzt8Gm",
+                                              "name": "SetTextBoth",
+                                              "params": [
+                                                {
+                                                  "id": "t_w1",
+                                                  "isOut": false,
+                                                  "name": "wName",
+                                                  "type": "String"
+                                                },
+                                                {
+                                                  "id": "t_m1",
+                                                  "isOut": false,
+                                                  "name": "msg",
+                                                  "type": "String"
+                                                }
+                                              ],
+                                              "returnType": null
+                                            },
+                                            "fields": {
+                                              "T": "W"
+                                            },
+                                            "inputs": {
+                                              "t_w1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "SVN5LY#HgQNb[%uW|O-v",
+                                                  "extraState": "String"
+                                                },
+                                                "block": {
+                                                  "type": "ipt",
+                                                  "id": "-u2m_Nu!@jB8^.wRb3Z-",
+                                                  "fields": {
+                                                    "V": "Txt_MatchWinner"
+                                                  }
+                                                }
+                                              },
+                                              "t_m1": {
+                                                "shadow": {
+                                                  "type": "tys",
+                                                  "id": "Du5jewd#-sz@iuVA/6{Z",
+                                                  "extraState": "String"
+                                                },
+                                                "block": {
+                                                  "type": "ipt",
+                                                  "id": "M49VNmoA379VTAHw?^.^",
+                                                  "fields": {
+                                                    "V": "RED TEAM VICTORY!"
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "next": {
+                                              "block": {
+                                                "type": "a",
+                                                "id": "1FD?4vSbLer64WF+T=z=",
+                                                "extraState": {
+                                                  "X": 441,
+                                                  "L": [
+                                                    1,
+                                                    2
+                                                  ],
+                                                  "O": [
+                                                    "",
+                                                    ""
+                                                  ],
+                                                  "T": "PlayPlayable",
+                                                  "OT": null
+                                                },
+                                                "inputs": {
+                                                  "P1": {
+                                                    "shadow": {
+                                                      "type": "tys",
+                                                      "id": "}GH9.lKjy8Og(*:EpS|;",
+                                                      "extraState": "PlayableOrListPlayable"
+                                                    },
+                                                    "block": {
+                                                      "type": "pke",
+                                                      "id": "9OP6ues.$klCX4OK/PPV",
+                                                      "fields": {
+                                                        "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                                        "E": "r0x2hhNb"
+                                                      }
+                                                    }
+                                                  },
+                                                  "P2": {
+                                                    "shadow": {
+                                                      "type": "ipb",
+                                                      "id": "FV?1SD7yUn]:vF?#H,fQ",
+                                                      "fields": {
+                                                        "V": "F"
+                                                      }
+                                                    },
+                                                    "block": {
+                                                      "type": "ipb",
+                                                      "id": "`(f.(efJJ`X4_x%5`{QY",
+                                                      "fields": {
+                                                        "V": "T"
+                                                      }
+                                                    }
+                                                  }
+                                                },
+                                                "next": {
+                                                  "block": {
+                                                    "type": "a",
+                                                    "id": "fr#IHRe@Y5_iXJO%?`B0",
+                                                    "extraState": {
+                                                      "X": 441,
+                                                      "L": [
+                                                        1,
+                                                        2
+                                                      ],
+                                                      "O": [
+                                                        "",
+                                                        ""
+                                                      ],
+                                                      "T": "PlayPlayable",
+                                                      "OT": null
+                                                    },
+                                                    "inputs": {
+                                                      "P1": {
+                                                        "shadow": {
+                                                          "type": "tys",
+                                                          "id": "y-t?dG|@G9IF/@q8]5|A",
+                                                          "extraState": "PlayableOrListPlayable"
+                                                        },
+                                                        "block": {
+                                                          "type": "pke",
+                                                          "id": "d)?y4u,^_JP#~aIzK)`W",
+                                                          "fields": {
+                                                            "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                                            "E": "UmIFfkOj"
+                                                          }
+                                                        }
+                                                      },
+                                                      "P2": {
+                                                        "shadow": {
+                                                          "type": "ipb",
+                                                          "id": "s10QILb9V3tfZTW0LB!c",
+                                                          "fields": {
+                                                            "V": "F"
+                                                          }
+                                                        },
+                                                        "block": {
+                                                          "type": "ipb",
+                                                          "id": "D?knOt;a4KZud3[QaFk6",
+                                                          "fields": {
+                                                            "V": "T"
+                                                          }
+                                                        }
+                                                      }
+                                                    },
+                                                    "next": {
+                                                      "block": {
+                                                        "type": "a",
+                                                        "id": "72Hms=I!n4*EfY{-v?9Z",
+                                                        "extraState": {
+                                                          "X": 1086,
+                                                          "L": [
+                                                            1,
+                                                            2
+                                                          ],
+                                                          "O": [
+                                                            "",
+                                                            ""
+                                                          ],
+                                                          "T": "PlayEmote",
+                                                          "OT": null
+                                                        },
+                                                        "inputs": {
+                                                          "P1": {
+                                                            "shadow": {
+                                                              "type": "tys",
+                                                              "id": "qBxtKfZ}Ktl,_niA02E(",
+                                                              "extraState": "PlayerOrNPC"
+                                                            },
+                                                            "block": {
+                                                              "type": "glg",
+                                                              "id": "b6YUs-QQ9#!;B+py?Io%",
+                                                              "fields": {
+                                                                "P": "P2_Player:Global"
+                                                              }
+                                                            }
+                                                          },
+                                                          "P2": {
+                                                            "shadow": {
+                                                              "type": "pem",
+                                                              "id": "yt1jn)jZ+xMnAvF`R716",
+                                                              "fields": {
+                                                                "V": ""
+                                                              }
+                                                            },
+                                                            "block": {
+                                                              "type": "pem",
+                                                              "id": "6~ilgx@@9zB$*+PD2(l+",
+                                                              "fields": {
+                                                                "V": "Emote_909000127"
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "D_else": {
+                "block": {
+                  "type": "ife1",
+                  "id": "1*/P*Cg~Z`/{%@`ivB|;",
+                  "extraState": {
+                    "X": 1,
+                    "CIDS": []
+                  },
+                  "inputs": {
+                    "C": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "UAuPJc;_%..,yAwmZ4i!",
+                        "extraState": "bool"
+                      },
+                      "block": {
+                        "type": "opc",
+                        "id": "#d[tdm3%UDRz7i?[Hf6}",
+                        "fields": {
+                          "O": "EQ"
+                        },
+                        "inputs": {
+                          "V1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "~%lUQ:2!v|7mZ8`Fot[R",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "lcg",
+                              "id": "WY~Vk4CHfG=vWe-[BdnN",
+                              "fields": {
+                                "VR": "WasDraw"
+                              }
+                            }
+                          },
+                          "V2": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "Hy`Rum$mf}UV,:]nLQ4f",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "ipb",
+                              "id": "70YE[A[KFv37wn0i1We+",
+                              "fields": {
+                                "V": "F"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "D": {
+                      "block": {
+                        "type": "gls",
+                        "id": "+8y]1X#^A(gWlAtwY:r~",
+                        "fields": {
+                          "P": "RoundNum:Global",
+                          "O": "UK"
+                        },
+                        "inputs": {
+                          "V": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "b}?,t?yiN.p/LOf]+Mj*",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "opa",
+                              "id": "pnwSjY1GlIoT`u$kq-h*",
+                              "extraState": {
+                                "X": 1
+                              },
+                              "fields": {
+                                "O": "AD"
+                              },
+                              "inputs": {
+                                "V1": {
+                                  "shadow": {
+                                    "type": "ipn",
+                                    "id": "*o@B[UTZ1XMJhjBNJVB7",
+                                    "fields": {
+                                      "V": "0"
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "glg",
+                                    "id": "|5wFC8R,U01K*@o[U=d:",
+                                    "fields": {
+                                      "P": "RoundNum:Global"
+                                    }
+                                  }
+                                },
+                                "V2": {
+                                  "shadow": {
+                                    "type": "ipn",
+                                    "id": "rLth`y^,W,0Hwaq^)b[_",
+                                    "fields": {
+                                      "V": "0"
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "ipi",
+                                    "id": "nvgop}5;F+8OH7V85wLo",
+                                    "fields": {
+                                      "V": 1
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "slsv4",
+                      "id": "a-(D80Yhhq_g8}8!*pch",
+                      "extraState": {
+                        "X": 0,
+                        "L": [],
+                        "O": [
+                          "o"
+                        ],
+                        "T": "signal_79589982",
+                        "OT": "Component"
+                      },
+                      "fields": {
+                        "TO": "0"
+                      },
+                      "inputs": {
+                        "ow": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "^p?ul*sK`lqTkhc*Ov#3",
+                            "extraState": "Component"
+                          },
+                          "block": {
+                            "type": "v",
+                            "id": ")GXmWp)Fi.y}#Bf@H{Xu",
+                            "extraState": {
+                              "X": 95,
+                              "L": [],
+                              "O": [],
+                              "T": "GetGlobalEntity",
+                              "OT": null
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "slr",
+        "id": "flK.]x0$]d/yZ@I/`88B",
+        "x": 0,
+        "y": 0,
+        "extraState": {
+          "X": 0,
+          "L": [],
+          "O": [
+            "o"
+          ],
+          "T": "signal_77121487",
+          "OT": "Component"
+        },
+        "next": {
+          "block": {
+            "type": "ife1",
+            "id": "vl@zqx!B:~Z~qOT7IEC3",
+            "extraState": {
+              "X": 1,
+              "CIDS": []
+            },
+            "inputs": {
+              "C": {
+                "shadow": {
+                  "type": "tys",
+                  "id": "~6;ecdmE60[cb2v}xH8!",
+                  "extraState": "bool"
+                },
+                "block": {
+                  "type": "opc",
+                  "id": "XL@R|IwHXtra@F}mjl1i",
+                  "fields": {
+                    "O": "EQ"
+                  },
+                  "inputs": {
+                    "V1": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "UI=dh_hozm8h~G(n4Git",
+                        "extraState": ""
+                      },
+                      "block": {
+                        "type": "glg",
+                        "id": "`f(_:@+^Y;7;s.9fSy@(",
+                        "fields": {
+                          "P": "GameState:Global"
+                        }
+                      }
+                    },
+                    "V2": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "mLlq,Qi+ImYO;a][?Iqr",
+                        "extraState": ""
+                      },
+                      "block": {
+                        "type": "ipi",
+                        "id": "-dKr6WyU/,d$2s@k=%qp",
+                        "fields": {
+                          "V": 4
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "D": {
+                "block": {
+                  "type": "gls",
+                  "id": "!!K8El1QGg3Jkm::%(j#",
+                  "fields": {
+                    "P": "P1_Wins:Global",
+                    "O": "UK"
+                  },
+                  "inputs": {
+                    "V": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "VKzOm#=(CBmapS@rkS6q",
+                        "extraState": ""
+                      },
+                      "block": {
+                        "type": "ipi",
+                        "id": "5#~3L3pVX)c;M4ZYQw{;",
+                        "fields": {
+                          "V": 0
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "gls",
+                      "id": ",=5_F5gTUGH=IXn/W4=x",
+                      "fields": {
+                        "P": "P2_Wins:Global",
+                        "O": "UK"
+                      },
+                      "inputs": {
+                        "V": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "Z/{~WMPnNo?)Kvg@m6OF",
+                            "extraState": ""
+                          },
+                          "block": {
+                            "type": "ipi",
+                            "id": "`Z:spP?Qk7C$Px+1PVA2",
+                            "fields": {
+                              "V": 0
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "gls",
+                          "id": "J/oM:dPB`^ODembeM~Zd",
+                          "fields": {
+                            "P": "RoundNum:Global",
+                            "O": "UK"
+                          },
+                          "inputs": {
+                            "V": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "{4LawmQ!rouSbmq,YakJ",
+                                "extraState": ""
+                              },
+                              "block": {
+                                "type": "ipi",
+                                "id": "rf{AE;{QbK^C*@)[NOz%",
+                                "fields": {
+                                  "V": 1
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "gls",
+                              "id": "HP4hZGIMT=~0)r_m#*7[",
+                              "fields": {
+                                "P": "Timer:Global",
+                                "O": "UK"
+                              },
+                              "inputs": {
+                                "V": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "k$htjt$Q-g-VuOcMOM+U",
+                                    "extraState": ""
+                                  },
+                                  "block": {
+                                    "type": "ipi",
+                                    "id": "lhK.?~,=X9K8E)]N7xYm",
+                                    "fields": {
+                                      "V": 10
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "gls",
+                                  "id": "@Mb!E])w@ZC:M8@Jh1GT",
+                                  "fields": {
+                                    "P": "P1_Pick:Global",
+                                    "O": "UK"
+                                  },
+                                  "inputs": {
+                                    "V": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "]4/0KlNO2Vgi%HCYR;h]",
+                                        "extraState": ""
+                                      },
+                                      "block": {
+                                        "type": "ipi",
+                                        "id": "`LOH6#eJN-QO!W2@z:b[",
+                                        "fields": {
+                                          "V": 0
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "next": {
+                                    "block": {
+                                      "type": "gls",
+                                      "id": "!SCfxaa(MmA1=yEmN)8-",
+                                      "fields": {
+                                        "P": "P2_Pick:Global",
+                                        "O": "UK"
+                                      },
+                                      "inputs": {
+                                        "V": {
+                                          "shadow": {
+                                            "type": "tys",
+                                            "id": "k{lB2lHGyG[_1VVOe5.z",
+                                            "extraState": ""
+                                          },
+                                          "block": {
+                                            "type": "ipi",
+                                            "id": "84N1}LV;jXA609/b5--u",
+                                            "fields": {
+                                              "V": 0
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "next": {
+                                        "block": {
+                                          "type": "gls",
+                                          "id": "O)fPL%ezd|lJ1]ivoyH`",
+                                          "fields": {
+                                            "P": "P1_Ready:Global",
+                                            "O": "UK"
+                                          },
+                                          "inputs": {
+                                            "V": {
+                                              "shadow": {
+                                                "type": "tys",
+                                                "id": "sqI,6whcJo{^g4RGoua}",
+                                                "extraState": ""
+                                              },
+                                              "block": {
+                                                "type": "ipb",
+                                                "id": "WV@wB?gt05#9(YlnLri*",
+                                                "fields": {
+                                                  "V": "F"
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "next": {
+                                            "block": {
+                                              "type": "gls",
+                                              "id": "A%J/3{bX52FqhR(w6Av$",
+                                              "fields": {
+                                                "P": "P2_Ready:Global",
+                                                "O": "UK"
+                                              },
+                                              "inputs": {
+                                                "V": {
+                                                  "shadow": {
+                                                    "type": "tys",
+                                                    "id": "A@G}DL%-g8kW7iPlP9Is",
+                                                    "extraState": ""
+                                                  },
+                                                  "block": {
+                                                    "type": "ipb",
+                                                    "id": "eEb}pkq~_(]jO|IzxBkS",
+                                                    "fields": {
+                                                      "V": "F"
+                                                    }
+                                                  }
+                                                }
+                                              },
+                                              "next": {
+                                                "block": {
+                                                  "type": "gls",
+                                                  "id": ";yD`:)@g1jtep_kk{X;S",
+                                                  "fields": {
+                                                    "P": "TimerRunning:Global",
+                                                    "O": "UK"
+                                                  },
+                                                  "inputs": {
+                                                    "V": {
+                                                      "shadow": {
+                                                        "type": "tys",
+                                                        "id": "FWvJewbq6PAerpfU5M;6",
+                                                        "extraState": ""
+                                                      },
+                                                      "block": {
+                                                        "type": "ipb",
+                                                        "id": "dikALS8G[q!?XfvcKKH{",
+                                                        "fields": {
+                                                          "V": "F"
+                                                        }
+                                                      }
+                                                    }
+                                                  },
+                                                  "next": {
+                                                    "block": {
+                                                      "type": "fca",
+                                                      "id": "f%j(m6f:1Hfa~GfXUZx*",
+                                                      "forceDisabled": true,
+                                                      "extraState": {
+                                                        "id": "^}(RWk}ezv}[I$eNY_]7",
+                                                        "name": "ResetAllProps",
+                                                        "params": [],
+                                                        "returnType": null
+                                                      },
+                                                      "fields": {
+                                                        "T": "W"
+                                                      },
+                                                      "next": {
+                                                        "block": {
+                                                          "type": "fca",
+                                                          "id": "IR%%Ync]U)?/T3iFC4/,",
+                                                          "forceDisabled": true,
+                                                          "extraState": {
+                                                            "id": "@t.!c8eiEIQ1iW5BM/%#",
+                                                            "name": "SetVisBoth",
+                                                            "params": [
+                                                              {
+                                                                "id": "a_w1",
+                                                                "isOut": false,
+                                                                "name": "wName",
+                                                                "type": "String"
+                                                              },
+                                                              {
+                                                                "id": "a_v1",
+                                                                "isOut": false,
+                                                                "name": "isVis",
+                                                                "type": "Bool"
+                                                              }
+                                                            ],
+                                                            "returnType": null
+                                                          },
+                                                          "fields": {
+                                                            "T": "W"
+                                                          },
+                                                          "inputs": {
+                                                            "a_w1": {
+                                                              "shadow": {
+                                                                "type": "tys",
+                                                                "id": "c55KWU=c|8v3/wKVORvq",
+                                                                "extraState": "String"
+                                                              },
+                                                              "block": {
+                                                                "type": "ipt",
+                                                                "id": ".F$bpm#@cyH`bEfZ!7G3",
+                                                                "fields": {
+                                                                  "V": "Panel_GameOver"
+                                                                }
+                                                              }
+                                                            },
+                                                            "a_v1": {
+                                                              "shadow": {
+                                                                "type": "tys",
+                                                                "id": "D1+ioxIBzLZT/}RB{_Yj",
+                                                                "extraState": "Bool"
+                                                              },
+                                                              "block": {
+                                                                "type": "ipb",
+                                                                "id": "=)n}[-LnI[|}#Zc|?oL/",
+                                                                "fields": {
+                                                                  "V": "F"
+                                                                }
+                                                              }
+                                                            }
+                                                          },
+                                                          "next": {
+                                                            "block": {
+                                                              "type": "fca",
+                                                              "id": "rQiT^d%J0DZ?GgL,y4~@",
+                                                              "forceDisabled": true,
+                                                              "extraState": {
+                                                                "id": "@t.!c8eiEIQ1iW5BM/%#",
+                                                                "name": "SetVisBoth",
+                                                                "params": [
+                                                                  {
+                                                                    "id": "a_w1",
+                                                                    "isOut": false,
+                                                                    "name": "wName",
+                                                                    "type": "String"
+                                                                  },
+                                                                  {
+                                                                    "id": "a_v1",
+                                                                    "isOut": false,
+                                                                    "name": "isVis",
+                                                                    "type": "Bool"
+                                                                  }
+                                                                ],
+                                                                "returnType": null
+                                                              },
+                                                              "fields": {
+                                                                "T": "W"
+                                                              },
+                                                              "inputs": {
+                                                                "a_w1": {
+                                                                  "shadow": {
+                                                                    "type": "tys",
+                                                                    "id": "AW39jZgq%2OVHvkM}id%",
+                                                                    "extraState": "String"
+                                                                  },
+                                                                  "block": {
+                                                                    "type": "ipt",
+                                                                    "id": "%7:P{cMlytj8WSmB:!xj",
+                                                                    "fields": {
+                                                                      "V": "Panel_CenterReveal"
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "a_v1": {
+                                                                  "shadow": {
+                                                                    "type": "tys",
+                                                                    "id": "V8Z]:X=KDHQbpaRlJBg5",
+                                                                    "extraState": "Bool"
+                                                                  },
+                                                                  "block": {
+                                                                    "type": "ipb",
+                                                                    "id": "_3,W;D-q!z}g%;]VlHir",
+                                                                    "fields": {
+                                                                      "V": "F"
+                                                                    }
+                                                                  }
+                                                                }
+                                                              },
+                                                              "next": {
+                                                                "block": {
+                                                                  "type": "fca",
+                                                                  "id": "MAbPv=2n_^aLR%d=b*zA",
+                                                                  "forceDisabled": true,
+                                                                  "extraState": {
+                                                                    "id": "@t.!c8eiEIQ1iW5BM/%#",
+                                                                    "name": "SetVisBoth",
+                                                                    "params": [
+                                                                      {
+                                                                        "id": "a_w1",
+                                                                        "isOut": false,
+                                                                        "name": "wName",
+                                                                        "type": "String"
+                                                                      },
+                                                                      {
+                                                                        "id": "a_v1",
+                                                                        "isOut": false,
+                                                                        "name": "isVis",
+                                                                        "type": "Bool"
+                                                                      }
+                                                                    ],
+                                                                    "returnType": null
+                                                                  },
+                                                                  "fields": {
+                                                                    "T": "W"
+                                                                  },
+                                                                  "inputs": {
+                                                                    "a_w1": {
+                                                                      "shadow": {
+                                                                        "type": "tys",
+                                                                        "id": "c`I@N6|njLWjX]A)974}",
+                                                                        "extraState": "String"
+                                                                      },
+                                                                      "block": {
+                                                                        "type": "ipt",
+                                                                        "id": "_?nrpMUJkd/Yw|0sRP-E",
+                                                                        "fields": {
+                                                                          "V": "Panel_BottomControls"
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "a_v1": {
+                                                                      "shadow": {
+                                                                        "type": "tys",
+                                                                        "id": "7+S?]l^9f1!=JEYV;P)m",
+                                                                        "extraState": "Bool"
+                                                                      },
+                                                                      "block": {
+                                                                        "type": "ipb",
+                                                                        "id": "HFE@Xi@amn};1V[VM/,L",
+                                                                        "fields": {
+                                                                          "V": "T"
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  },
+                                                                  "next": {
+                                                                    "block": {
+                                                                      "type": "fca",
+                                                                      "id": "8i$]cM3s,$2@6uCH;Up/",
+                                                                      "forceDisabled": true,
+                                                                      "extraState": {
+                                                                        "id": "-yh`q(sQ`NF{HERzt8Gm",
+                                                                        "name": "SetTextBoth",
+                                                                        "params": [
+                                                                          {
+                                                                            "id": "t_w1",
+                                                                            "isOut": false,
+                                                                            "name": "wName",
+                                                                            "type": "String"
+                                                                          },
+                                                                          {
+                                                                            "id": "t_m1",
+                                                                            "isOut": false,
+                                                                            "name": "msg",
+                                                                            "type": "String"
+                                                                          }
+                                                                        ],
+                                                                        "returnType": null
+                                                                      },
+                                                                      "fields": {
+                                                                        "T": "W"
+                                                                      },
+                                                                      "inputs": {
+                                                                        "t_w1": {
+                                                                          "shadow": {
+                                                                            "type": "tys",
+                                                                            "id": "w@2:3s`n%Gg|!Bxo$AcO",
+                                                                            "extraState": "String"
+                                                                          },
+                                                                          "block": {
+                                                                            "type": "ipt",
+                                                                            "id": "chZH[SPn@nJ)z|^jM9~1",
+                                                                            "fields": {
+                                                                              "V": "Txt_Score"
+                                                                            }
+                                                                          }
+                                                                        },
+                                                                        "t_m1": {
+                                                                          "shadow": {
+                                                                            "type": "tys",
+                                                                            "id": "-qs]-N[rRaGlIQ`_^:~8",
+                                                                            "extraState": "String"
+                                                                          },
+                                                                          "block": {
+                                                                            "type": "ipt",
+                                                                            "id": "S{uh7SBRh!Y+y(Yf.WNU",
+                                                                            "fields": {
+                                                                              "V": "BLUE 0  :  0 RED"
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      },
+                                                                      "next": {
+                                                                        "block": {
+                                                                          "type": "fca",
+                                                                          "id": "FeSO$R2}R?@C$.jX!@s9",
+                                                                          "forceDisabled": true,
+                                                                          "extraState": {
+                                                                            "id": "-yh`q(sQ`NF{HERzt8Gm",
+                                                                            "name": "SetTextBoth",
+                                                                            "params": [
+                                                                              {
+                                                                                "id": "t_w1",
+                                                                                "isOut": false,
+                                                                                "name": "wName",
+                                                                                "type": "String"
+                                                                              },
+                                                                              {
+                                                                                "id": "t_m1",
+                                                                                "isOut": false,
+                                                                                "name": "msg",
+                                                                                "type": "String"
+                                                                              }
+                                                                            ],
+                                                                            "returnType": null
+                                                                          },
+                                                                          "fields": {
+                                                                            "T": "W"
+                                                                          },
+                                                                          "inputs": {
+                                                                            "t_w1": {
+                                                                              "shadow": {
+                                                                                "type": "tys",
+                                                                                "id": "-eeiT^7GfooR0Xk1nzny",
+                                                                                "extraState": "String"
+                                                                              },
+                                                                              "block": {
+                                                                                "type": "ipt",
+                                                                                "id": ":6^?Ha4ADx@JN*U,F*+:",
+                                                                                "fields": {
+                                                                                  "V": "Txt_Round"
+                                                                                }
+                                                                              }
+                                                                            },
+                                                                            "t_m1": {
+                                                                              "shadow": {
+                                                                                "type": "tys",
+                                                                                "id": "MOWxphOL^)Mbm]q)R~To",
+                                                                                "extraState": "String"
+                                                                              },
+                                                                              "block": {
+                                                                                "type": "ipt",
+                                                                                "id": "+SB%M,Yn.[o4A.w[xAda",
+                                                                                "fields": {
+                                                                                  "V": "ROUND 1"
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          },
+                                                                          "next": {
+                                                                            "block": {
+                                                                              "type": "slsv4",
+                                                                              "id": "YU?VDp@g4nBPsM3I;}eI",
+                                                                              "extraState": {
+                                                                                "X": 0,
+                                                                                "L": [],
+                                                                                "O": [
+                                                                                  "o"
+                                                                                ],
+                                                                                "T": "signal_79589982",
+                                                                                "OT": "Component"
+                                                                              },
+                                                                              "fields": {
+                                                                                "TO": "0"
+                                                                              },
+                                                                              "inputs": {
+                                                                                "ow": {
+                                                                                  "shadow": {
+                                                                                    "type": "tys",
+                                                                                    "id": "bxP`#DI^r7q095d{HyeG",
+                                                                                    "extraState": "Component"
+                                                                                  },
+                                                                                  "block": {
+                                                                                    "type": "v",
+                                                                                    "id": "vXo!iPV+)p9zGlBT|c/H",
+                                                                                    "extraState": {
+                                                                                      "X": 95,
+                                                                                      "L": [],
+                                                                                      "O": [],
+                                                                                      "T": "GetGlobalEntity",
+                                                                                      "OT": null
+                                                                                    }
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "fna",
+        "id": "@t.!c8eiEIQ1iW5BM/%#",
+        "x": 0,
+        "y": 0,
+        "extraState": [
+          {
+            "id": "a_w1",
+            "isOut": false,
+            "name": "wName",
+            "type": "String"
+          },
+          {
+            "id": "a_v1",
+            "isOut": false,
+            "name": "isVis",
+            "type": "Bool"
+          }
+        ],
+        "fields": {
+          "N": "SetVisBoth",
+          "a_w1": {
+            "name": "wName",
+            "type": "String"
+          },
+          "a_v1": {
+            "name": "isVis",
+            "type": "Bool"
+          }
+        },
+        "inputs": {
+          "D": {
+            "block": {
+              "type": "ife1",
+              "id": "vTkCCfB[yuS#(gCS:cS0",
+              "extraState": {
+                "X": 1,
+                "CIDS": []
+              },
+              "inputs": {
+                "C": {
+                  "shadow": {
+                    "type": "tys",
+                    "id": "/=1fls-c9^T0)Yn*ORc^",
+                    "extraState": "bool"
+                  },
+                  "block": {
+                    "type": "opc",
+                    "id": "zl]p1RgEvvV}(L!t~::u",
+                    "fields": {
+                      "O": "NE"
+                    },
+                    "inputs": {
+                      "V1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "es)N85?L#B:-s2tnXw3}",
+                          "extraState": ""
+                        },
+                        "block": {
+                          "type": "glg",
+                          "id": "gRc@@6P8h|VI-wRo1y;9",
+                          "fields": {
+                            "P": "P1_Player:Global"
+                          }
+                        }
+                      },
+                      "V2": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "dEQdfCuHipl~=U%4fHVs",
+                          "extraState": ""
+                        },
+                        "block": {
+                          "type": "nul",
+                          "id": "V2=/|;Qbg{7![wj(l[kF"
+                        }
+                      }
+                    }
+                  }
+                },
+                "D": {
+                  "block": {
+                    "type": "prs",
+                    "id": "BQsQ:gDh0bd%E={q/0_^",
+                    "fields": {
+                      "P": "ActiveSelf:HudWidget",
+                      "O": "UK"
+                    },
+                    "inputs": {
+                      "H": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "Agw{gua}!/I)ZTH0}MxO",
+                          "extraState": "Component"
+                        },
+                        "block": {
+                          "type": "v",
+                          "id": "[bV7l4ng7,qVMMQER!.y",
+                          "extraState": {
+                            "X": 315,
+                            "L": [
+                              1,
+                              2,
+                              3
+                            ],
+                            "O": [
+                              "",
+                              "",
+                              ""
+                            ],
+                            "T": "GetWidgetFromCustomHudByString",
+                            "OT": null
+                          },
+                          "inputs": {
+                            "P1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "v`1K6v[W|!O.XQSwm=gv",
+                                "extraState": "PlayerOrObserver"
+                              },
+                              "block": {
+                                "type": "glg",
+                                "id": "6FZr3+?`hKqvMX8Ig?~g",
+                                "fields": {
+                                  "P": "P1_Player:Global"
+                                }
+                              }
+                            },
+                            "P2": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "qgFTw{W].h^_`kj9LK(F",
+                                "extraState": "CustomHud"
+                              },
+                              "block": {
+                                "type": "prg",
+                                "id": "gqG/-0sXy;=4]?qvKo`S",
+                                "extraState": {
+                                  "X": 1,
+                                  "T": ""
+                                },
+                                "fields": {
+                                  "P": "MyHud:Player"
+                                },
+                                "inputs": {
+                                  "H": {
+                                    "shadow": {
+                                      "type": "tys",
+                                      "id": "7GwNI7hA#2Jk84|CSf~z",
+                                      "extraState": "Component"
+                                    },
+                                    "block": {
+                                      "type": "glg",
+                                      "id": "B3L[AACNal+CMDsOu^yC",
+                                      "fields": {
+                                        "P": "P1_Player:Global"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "P3": {
+                              "shadow": {
+                                "type": "ipt",
+                                "id": "[NG6{-JU;hVU075G8*P}",
+                                "fields": {
+                                  "V": ""
+                                }
+                              },
+                              "block": {
+                                "type": "lcg",
+                                "id": "4KCor$][Pv#3h^tp^-=4",
+                                "fields": {
+                                  "VR": "wName"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "V": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "]QCIjE0GtQP1QE%X;`bR",
+                          "extraState": ""
+                        },
+                        "block": {
+                          "type": "lcg",
+                          "id": "`K{^f(p=y3@wZV%Y!caX",
+                          "fields": {
+                            "VR": "isVis"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "ife1",
+                  "id": "F!A?.PE?[_c#]8%5jVAF",
+                  "extraState": {
+                    "X": 1,
+                    "CIDS": []
+                  },
+                  "inputs": {
+                    "C": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "~KPf1UFz4iDq:dTgxC%;",
+                        "extraState": "bool"
+                      },
+                      "block": {
+                        "type": "opc",
+                        "id": "DDL0R?|poN^1NZo!?zZk",
+                        "fields": {
+                          "O": "NE"
+                        },
+                        "inputs": {
+                          "V1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": ";j;Q4WzJzS8]:.NhcYSS",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "glg",
+                              "id": "|iHLxI-5{JZ+]hhXGFsB",
+                              "fields": {
+                                "P": "P2_Player:Global"
+                              }
+                            }
+                          },
+                          "V2": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "uYo?[WDUWq1P9D]}!]dq",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "nul",
+                              "id": "M[u@VS?r{a34z^=6^uJU"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "D": {
+                      "block": {
+                        "type": "prs",
+                        "id": "~#bb0]_al0:Q/?q;d%}A",
+                        "fields": {
+                          "P": "ActiveSelf:HudWidget",
+                          "O": "UK"
+                        },
+                        "inputs": {
+                          "H": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "zdD9?Cz?fDvRKRmhX[(x",
+                              "extraState": "Component"
+                            },
+                            "block": {
+                              "type": "v",
+                              "id": "?^SwmzTJ6t1t5*c:?;.Y",
+                              "extraState": {
+                                "X": 315,
+                                "L": [
+                                  1,
+                                  2,
+                                  3
+                                ],
+                                "O": [
+                                  "",
+                                  "",
+                                  ""
+                                ],
+                                "T": "GetWidgetFromCustomHudByString",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "unZ#G+zOr{?t~m8B1tr5",
+                                    "extraState": "PlayerOrObserver"
+                                  },
+                                  "block": {
+                                    "type": "glg",
+                                    "id": "to{HC@TxpJj({1EF@BA5",
+                                    "fields": {
+                                      "P": "P2_Player:Global"
+                                    }
+                                  }
+                                },
+                                "P2": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "n5^-S1kK?n/gva(h.*vk",
+                                    "extraState": "CustomHud"
+                                  },
+                                  "block": {
+                                    "type": "prg",
+                                    "id": "wBn/Og|?2-RR^7ow)Ut8",
+                                    "extraState": {
+                                      "X": 1,
+                                      "T": ""
+                                    },
+                                    "fields": {
+                                      "P": "MyHud:Player"
+                                    },
+                                    "inputs": {
+                                      "H": {
+                                        "shadow": {
+                                          "type": "tys",
+                                          "id": "?wl0ERV?B3):PW({:DyK",
+                                          "extraState": "Component"
+                                        },
+                                        "block": {
+                                          "type": "glg",
+                                          "id": "F:nVw^HAD`BXL[1=Vh10",
+                                          "fields": {
+                                            "P": "P2_Player:Global"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "P3": {
+                                  "shadow": {
+                                    "type": "ipt",
+                                    "id": "#|27_4tK.z8GJvrB@rC:",
+                                    "fields": {
+                                      "V": ""
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "4E[aU3vL%-?(]VE~(f_n",
+                                    "fields": {
+                                      "VR": "wName"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "V": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "pRciD%.Vho!]HM:KaGc=",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "lcg",
+                              "id": "8;W-oghDD^$Q@l9s%Lw0",
+                              "fields": {
+                                "VR": "isVis"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "fna",
+        "id": "-yh`q(sQ`NF{HERzt8Gm",
+        "x": 0,
+        "y": 0,
+        "extraState": [
+          {
+            "id": "t_w1",
+            "isOut": false,
+            "name": "wName",
+            "type": "String"
+          },
+          {
+            "id": "t_m1",
+            "isOut": false,
+            "name": "msg",
+            "type": "String"
+          }
+        ],
+        "fields": {
+          "N": "SetTextBoth",
+          "t_w1": {
+            "name": "wName",
+            "type": "String"
+          },
+          "t_m1": {
+            "name": "msg",
+            "type": "String"
+          }
+        },
+        "inputs": {
+          "D": {
+            "block": {
+              "type": "ife1",
+              "id": "l{AAmo_v0ql[!R}JR}Vy",
+              "extraState": {
+                "X": 1,
+                "CIDS": []
+              },
+              "inputs": {
+                "C": {
+                  "shadow": {
+                    "type": "tys",
+                    "id": "[KM!o)|n/a8,M0U!A$M;",
+                    "extraState": "bool"
+                  },
+                  "block": {
+                    "type": "opc",
+                    "id": "1YaD@@a:a.z2:Z-ILQ7v",
+                    "fields": {
+                      "O": "NE"
+                    },
+                    "inputs": {
+                      "V1": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "kyBs,jRN`g)tfR$)i45_",
+                          "extraState": ""
+                        },
+                        "block": {
+                          "type": "glg",
+                          "id": "2+=D;jdKKH~T%Bd}wJG[",
+                          "fields": {
+                            "P": "P1_Player:Global"
+                          }
+                        }
+                      },
+                      "V2": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "|FbXk;II-UIno+-*!Rb`",
+                          "extraState": ""
+                        },
+                        "block": {
+                          "type": "nul",
+                          "id": "r^q{HKE;mB7B@-TX$,[1"
+                        }
+                      }
+                    }
+                  }
+                },
+                "D": {
+                  "block": {
+                    "type": "prs",
+                    "id": "hY:,=AQR,vpF73p-_X:Y",
+                    "fields": {
+                      "P": "Text:HudLabelWidget",
+                      "O": "UK"
+                    },
+                    "inputs": {
+                      "H": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "[0G=93svy,avu0I4p_~e",
+                          "extraState": "Component"
+                        },
+                        "block": {
+                          "type": "v",
+                          "id": ")*ZU]O_N_4^O[Zz[0e*L",
+                          "extraState": {
+                            "X": 315,
+                            "L": [
+                              1,
+                              2,
+                              3
+                            ],
+                            "O": [
+                              "",
+                              "",
+                              ""
+                            ],
+                            "T": "GetWidgetFromCustomHudByString",
+                            "OT": null
+                          },
+                          "inputs": {
+                            "P1": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "Em=Fw#7DVrXQDI(SHv=g",
+                                "extraState": "PlayerOrObserver"
+                              },
+                              "block": {
+                                "type": "glg",
+                                "id": "/6Kn}@#91XK=(kEtyPNm",
+                                "fields": {
+                                  "P": "P1_Player:Global"
+                                }
+                              }
+                            },
+                            "P2": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "S:{|/%#*uI-W6s?L=tlo",
+                                "extraState": "CustomHud"
+                              },
+                              "block": {
+                                "type": "prg",
+                                "id": "/=3X,J6A|B^-1lx)E2I}",
+                                "extraState": {
+                                  "X": 1,
+                                  "T": ""
+                                },
+                                "fields": {
+                                  "P": "MyHud:Player"
+                                },
+                                "inputs": {
+                                  "H": {
+                                    "shadow": {
+                                      "type": "tys",
+                                      "id": "9I=.2G/MG6!#Wa)68ut{",
+                                      "extraState": "Component"
+                                    },
+                                    "block": {
+                                      "type": "glg",
+                                      "id": "8;0FhB_(-En(+g1l(jgh",
+                                      "fields": {
+                                        "P": "P1_Player:Global"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "P3": {
+                              "shadow": {
+                                "type": "ipt",
+                                "id": "1EJ{gzyqn028aRxYMz^m",
+                                "fields": {
+                                  "V": ""
+                                }
+                              },
+                              "block": {
+                                "type": "lcg",
+                                "id": "}.{22DEY;f49xA8/qEX~",
+                                "fields": {
+                                  "VR": "wName"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "V": {
+                        "shadow": {
+                          "type": "tys",
+                          "id": "|S34xr:uFLq5|WCWVr#C",
+                          "extraState": ""
+                        },
+                        "block": {
+                          "type": "lcg",
+                          "id": "dII]hTjT@oc$|igk]?|n",
+                          "fields": {
+                            "VR": "msg"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "ife1",
+                  "id": "8}u/TA=]Mu#BbbFg,f6w",
+                  "extraState": {
+                    "X": 1,
+                    "CIDS": []
+                  },
+                  "inputs": {
+                    "C": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "s{+uYOO;+LiLs12W9L}n",
+                        "extraState": "bool"
+                      },
+                      "block": {
+                        "type": "opc",
+                        "id": "eed_?g5h34XvbA]~!+Zr",
+                        "fields": {
+                          "O": "NE"
+                        },
+                        "inputs": {
+                          "V1": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "uQu-wL/}8}|Q,A.d%.mu",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "glg",
+                              "id": "I!bS!QBB/YB/?SkaO2%r",
+                              "fields": {
+                                "P": "P2_Player:Global"
+                              }
+                            }
+                          },
+                          "V2": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "tN=K_Fw(:AY_ZU4w(zF~",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "nul",
+                              "id": "dsC=PK9uV^{15j{rBaj|"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "D": {
+                      "block": {
+                        "type": "prs",
+                        "id": "-{80R;|Y)=B0?v9O^@nB",
+                        "fields": {
+                          "P": "Text:HudLabelWidget",
+                          "O": "UK"
+                        },
+                        "inputs": {
+                          "H": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "7sntA3**u{9=yAhauv0p",
+                              "extraState": "Component"
+                            },
+                            "block": {
+                              "type": "v",
+                              "id": "~;v4Z%Q}N8E,}*`*g)Y6",
+                              "extraState": {
+                                "X": 315,
+                                "L": [
+                                  1,
+                                  2,
+                                  3
+                                ],
+                                "O": [
+                                  "",
+                                  "",
+                                  ""
+                                ],
+                                "T": "GetWidgetFromCustomHudByString",
+                                "OT": null
+                              },
+                              "inputs": {
+                                "P1": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "CU=qXMSZQ(ih3wXPzR5]",
+                                    "extraState": "PlayerOrObserver"
+                                  },
+                                  "block": {
+                                    "type": "glg",
+                                    "id": "r45(DiTV7OoA#67kyqo;",
+                                    "fields": {
+                                      "P": "P2_Player:Global"
+                                    }
+                                  }
+                                },
+                                "P2": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "W.Q5bz}-OnIMWe/J!sWS",
+                                    "extraState": "CustomHud"
+                                  },
+                                  "block": {
+                                    "type": "prg",
+                                    "id": "qX(!g^l[-$KtBhU%Hg$Q",
+                                    "extraState": {
+                                      "X": 1,
+                                      "T": ""
+                                    },
+                                    "fields": {
+                                      "P": "MyHud:Player"
+                                    },
+                                    "inputs": {
+                                      "H": {
+                                        "shadow": {
+                                          "type": "tys",
+                                          "id": "A(}ZLkA]IJQ1Y-O3pKpo",
+                                          "extraState": "Component"
+                                        },
+                                        "block": {
+                                          "type": "glg",
+                                          "id": "VKOsIGrme^vB#U9S@(/v",
+                                          "fields": {
+                                            "P": "P2_Player:Global"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "P3": {
+                                  "shadow": {
+                                    "type": "ipt",
+                                    "id": "#m/O:7lxm7:]Tf`VGFxM",
+                                    "fields": {
+                                      "V": ""
+                                    }
+                                  },
+                                  "block": {
+                                    "type": "lcg",
+                                    "id": "3q@$YtUK=],1K0/2S[]4",
+                                    "fields": {
+                                      "VR": "wName"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "V": {
+                            "shadow": {
+                              "type": "tys",
+                              "id": "p?/{ceHvsS/2E|H|%;5b",
+                              "extraState": ""
+                            },
+                            "block": {
+                              "type": "lcg",
+                              "id": "a.[pF-8HbY?Dp6R8$6v|",
+                              "fields": {
+                                "VR": "msg"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "fna",
+        "id": "^}(RWk}ezv}[I$eNY_]7",
+        "x": 0,
+        "y": 0,
+        "extraState": [],
+        "fields": {
+          "N": "ResetAllProps"
+        },
+        "inputs": {
+          "D": {
+            "block": {
+              "type": "prs",
+              "id": "ENKhfTD`qI?A*8+r8R6f",
+              "fields": {
+                "P": "Position:Transform",
+                "O": "UK"
+              },
+              "inputs": {
+                "H": {
+                  "shadow": {
+                    "type": "tys",
+                    "id": "#t#.}@NF#oKv{k%Z,Io2",
+                    "extraState": "Component"
+                  },
+                  "block": {
+                    "type": "pke",
+                    "id": "6O{w(f/5`V[TZJ9px7QT",
+                    "fields": {
+                      "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                      "E": "xW7ZB7un"
+                    }
+                  }
+                },
+                "V": {
+                  "shadow": {
+                    "type": "tys",
+                    "id": "G;Hp$d6XV(],nx^`Iyiw",
+                    "extraState": ""
+                  },
+                  "block": {
+                    "type": "v",
+                    "id": "vr(|XT#=6RTzx,P7l5^3",
+                    "extraState": {
+                      "X": 56,
+                      "L": [
+                        1,
+                        2,
+                        3
+                      ],
+                      "O": [
+                        "",
+                        "",
+                        ""
+                      ],
+                      "T": "NewVector",
+                      "OT": null
+                    },
+                    "inputs": {
+                      "P1": {
+                        "shadow": {
+                          "type": "ipf",
+                          "id": "PSRFx=!x4,m,BxF8[hlX",
+                          "fields": {
+                            "V": 0
+                          }
+                        },
+                        "block": {
+                          "type": "ipf",
+                          "id": "n3!=lO42+)FH{v#`:ws$",
+                          "fields": {
+                            "V": -3
+                          }
+                        }
+                      },
+                      "P2": {
+                        "shadow": {
+                          "type": "ipf",
+                          "id": "QtXRWBgk4:L!/z!7*z]^",
+                          "fields": {
+                            "V": 0
+                          }
+                        },
+                        "block": {
+                          "type": "ipf",
+                          "id": ",J85aNd9c/$J^F:L**3Q",
+                          "fields": {
+                            "V": -20
+                          }
+                        }
+                      },
+                      "P3": {
+                        "shadow": {
+                          "type": "ipf",
+                          "id": "ez7c]?Rg-T`2:D#|,o~D",
+                          "fields": {
+                            "V": 0
+                          }
+                        },
+                        "block": {
+                          "type": "ipf",
+                          "id": "UX/;hLgS/X~uPviAtln%",
+                          "fields": {
+                            "V": -2
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "prs",
+                  "id": ";M,c,N:(XMNblzMv+?AI",
+                  "fields": {
+                    "P": "Position:Transform",
+                    "O": "UK"
+                  },
+                  "inputs": {
+                    "H": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "iC44(g9Z/`Yn$#tz/#a:",
+                        "extraState": "Component"
+                      },
+                      "block": {
+                        "type": "pke",
+                        "id": ")]:^ky#Jwak[^x$c2tFo",
+                        "fields": {
+                          "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                          "E": "SIsS2tYc"
+                        }
+                      }
+                    },
+                    "V": {
+                      "shadow": {
+                        "type": "tys",
+                        "id": "hj:~W-arGR$ZR(BIf*bN",
+                        "extraState": ""
+                      },
+                      "block": {
+                        "type": "v",
+                        "id": "0mO-jI=vaVj.lwST0,A^",
+                        "extraState": {
+                          "X": 56,
+                          "L": [
+                            1,
+                            2,
+                            3
+                          ],
+                          "O": [
+                            "",
+                            "",
+                            ""
+                          ],
+                          "T": "NewVector",
+                          "OT": null
+                        },
+                        "inputs": {
+                          "P1": {
+                            "shadow": {
+                              "type": "ipf",
+                              "id": "IKGB=iLlM))]t7*Y!2p/",
+                              "fields": {
+                                "V": 0
+                              }
+                            },
+                            "block": {
+                              "type": "ipf",
+                              "id": "F2LtT]Z$z8~p=jZ{5fMn",
+                              "fields": {
+                                "V": 0
+                              }
+                            }
+                          },
+                          "P2": {
+                            "shadow": {
+                              "type": "ipf",
+                              "id": "y8mH7f(DIRn`.QmNU(,N",
+                              "fields": {
+                                "V": 0
+                              }
+                            },
+                            "block": {
+                              "type": "ipf",
+                              "id": "z?hJF4I|2_k%mUym8j(a",
+                              "fields": {
+                                "V": -20
+                              }
+                            }
+                          },
+                          "P3": {
+                            "shadow": {
+                              "type": "ipf",
+                              "id": "C!oq.*PiBDt;{wdU*`rZ",
+                              "fields": {
+                                "V": 0
+                              }
+                            },
+                            "block": {
+                              "type": "ipf",
+                              "id": "3o,(0z9Q$pwM5G~=)x5L",
+                              "fields": {
+                                "V": -2
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "next": {
+                    "block": {
+                      "type": "prs",
+                      "id": "V@2:6FeaCYMY!X@[B5pF",
+                      "fields": {
+                        "P": "Position:Transform",
+                        "O": "UK"
+                      },
+                      "inputs": {
+                        "H": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "|0*HjT#t~i.pi|L)i};9",
+                            "extraState": "Component"
+                          },
+                          "block": {
+                            "type": "pke",
+                            "id": "{OU3Z!0|hi6y1%E_bQ[^",
+                            "fields": {
+                              "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                              "E": "ekuqeewn"
+                            }
+                          }
+                        },
+                        "V": {
+                          "shadow": {
+                            "type": "tys",
+                            "id": "iz655gA}:2@2Xn*ac5N`",
+                            "extraState": ""
+                          },
+                          "block": {
+                            "type": "v",
+                            "id": "(5IB`J2r/,z~#uV26.|I",
+                            "extraState": {
+                              "X": 56,
+                              "L": [
+                                1,
+                                2,
+                                3
+                              ],
+                              "O": [
+                                "",
+                                "",
+                                ""
+                              ],
+                              "T": "NewVector",
+                              "OT": null
+                            },
+                            "inputs": {
+                              "P1": {
+                                "shadow": {
+                                  "type": "ipf",
+                                  "id": "[g=Qd3~`K;-z*mOkZ909",
+                                  "fields": {
+                                    "V": 0
+                                  }
+                                },
+                                "block": {
+                                  "type": "ipf",
+                                  "id": "jHox8s?7rOMaW6gqWWDZ",
+                                  "fields": {
+                                    "V": 3
+                                  }
+                                }
+                              },
+                              "P2": {
+                                "shadow": {
+                                  "type": "ipf",
+                                  "id": "`oFZ@?d88w`%[-+bd42O",
+                                  "fields": {
+                                    "V": 0
+                                  }
+                                },
+                                "block": {
+                                  "type": "ipf",
+                                  "id": "{za|:HFK{W^[$G#jbdFH",
+                                  "fields": {
+                                    "V": -20
+                                  }
+                                }
+                              },
+                              "P3": {
+                                "shadow": {
+                                  "type": "ipf",
+                                  "id": "b3;Zf?+kKM-O7f.teq]X",
+                                  "fields": {
+                                    "V": 0
+                                  }
+                                },
+                                "block": {
+                                  "type": "ipf",
+                                  "id": "2:|c9@8R+5gQ9R3Uwdep",
+                                  "fields": {
+                                    "V": -2
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "next": {
+                        "block": {
+                          "type": "prs",
+                          "id": "q(s-[amCC0run8]f{U5L",
+                          "fields": {
+                            "P": "Position:Transform",
+                            "O": "UK"
+                          },
+                          "inputs": {
+                            "H": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": "N?42hu%?p0M1o,P=Yv1H",
+                                "extraState": "Component"
+                              },
+                              "block": {
+                                "type": "pke",
+                                "id": "|Hem;*4s8]}P0um?AHIs",
+                                "fields": {
+                                  "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                  "E": "NEpcaySz"
+                                }
+                              }
+                            },
+                            "V": {
+                              "shadow": {
+                                "type": "tys",
+                                "id": ".5V?MGQw-d/3M5^:(gh+",
+                                "extraState": ""
+                              },
+                              "block": {
+                                "type": "v",
+                                "id": "2%)$3n3bi:H)JE[C2}76",
+                                "extraState": {
+                                  "X": 56,
+                                  "L": [
+                                    1,
+                                    2,
+                                    3
+                                  ],
+                                  "O": [
+                                    "",
+                                    "",
+                                    ""
+                                  ],
+                                  "T": "NewVector",
+                                  "OT": null
+                                },
+                                "inputs": {
+                                  "P1": {
+                                    "shadow": {
+                                      "type": "ipf",
+                                      "id": "HQU+`#C@^{40nb+DZjh9",
+                                      "fields": {
+                                        "V": 0
+                                      }
+                                    },
+                                    "block": {
+                                      "type": "ipf",
+                                      "id": "#Y:7JU8ri]]Cq^t]A(`~",
+                                      "fields": {
+                                        "V": -3
+                                      }
+                                    }
+                                  },
+                                  "P2": {
+                                    "shadow": {
+                                      "type": "ipf",
+                                      "id": "Ukc6f+0M{S,+}NWcOmu,",
+                                      "fields": {
+                                        "V": 0
+                                      }
+                                    },
+                                    "block": {
+                                      "type": "ipf",
+                                      "id": "4Gyu*^fM*hmwJ/J%pjya",
+                                      "fields": {
+                                        "V": -20
+                                      }
+                                    }
+                                  },
+                                  "P3": {
+                                    "shadow": {
+                                      "type": "ipf",
+                                      "id": "p%rqpsKcp.5rUOQy~%gx",
+                                      "fields": {
+                                        "V": 0
+                                      }
+                                    },
+                                    "block": {
+                                      "type": "ipf",
+                                      "id": "y)}A/kJ#q/T+pz,s?l}5",
+                                      "fields": {
+                                        "V": 2
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "next": {
+                            "block": {
+                              "type": "prs",
+                              "id": "j4Rk526d!l0A@q!DZW2x",
+                              "fields": {
+                                "P": "Position:Transform",
+                                "O": "UK"
+                              },
+                              "inputs": {
+                                "H": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "_B:1C*:6P+5/bq7$74Ms",
+                                    "extraState": "Component"
+                                  },
+                                  "block": {
+                                    "type": "pke",
+                                    "id": "u/hEA}Mf*~~2Mv@GX8Cd",
+                                    "fields": {
+                                      "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                      "E": "qJoVh3EW"
+                                    }
+                                  }
+                                },
+                                "V": {
+                                  "shadow": {
+                                    "type": "tys",
+                                    "id": "3@5?YYQlR5Gcljs-n$V0",
+                                    "extraState": ""
+                                  },
+                                  "block": {
+                                    "type": "v",
+                                    "id": "ACtQP?Yhvp^.)I|*H*0v",
+                                    "extraState": {
+                                      "X": 56,
+                                      "L": [
+                                        1,
+                                        2,
+                                        3
+                                      ],
+                                      "O": [
+                                        "",
+                                        "",
+                                        ""
+                                      ],
+                                      "T": "NewVector",
+                                      "OT": null
+                                    },
+                                    "inputs": {
+                                      "P1": {
+                                        "shadow": {
+                                          "type": "ipf",
+                                          "id": "HZ8+t+l+^xQ]]^0,N8bV",
+                                          "fields": {
+                                            "V": 0
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "ipf",
+                                          "id": "H)ik4T;DuItartI6n|_g",
+                                          "fields": {
+                                            "V": 0
+                                          }
+                                        }
+                                      },
+                                      "P2": {
+                                        "shadow": {
+                                          "type": "ipf",
+                                          "id": ":9~Go%Ql?`fQ(_XlznDu",
+                                          "fields": {
+                                            "V": 0
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "ipf",
+                                          "id": "TB^1y]h[RnSN;lz$6|3y",
+                                          "fields": {
+                                            "V": -20
+                                          }
+                                        }
+                                      },
+                                      "P3": {
+                                        "shadow": {
+                                          "type": "ipf",
+                                          "id": "eolWATqVOS+B83eBjb(G",
+                                          "fields": {
+                                            "V": 0
+                                          }
+                                        },
+                                        "block": {
+                                          "type": "ipf",
+                                          "id": "#?TG!%Gms}AZZ|0g~.yd",
+                                          "fields": {
+                                            "V": 2
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "next": {
+                                "block": {
+                                  "type": "prs",
+                                  "id": "eZNV0v%=qo:ztU]c*-nR",
+                                  "fields": {
+                                    "P": "Position:Transform",
+                                    "O": "UK"
+                                  },
+                                  "inputs": {
+                                    "H": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "Q9Qs=J^2VrA9GR03%3RK",
+                                        "extraState": "Component"
+                                      },
+                                      "block": {
+                                        "type": "pke",
+                                        "id": "r(q+Oth8y1GP~eu|`CC+",
+                                        "fields": {
+                                          "HD": "ew30utg8hd7-lw7lj2ed-m7knbltuzlg",
+                                          "E": "yAum8dXQ"
+                                        }
+                                      }
+                                    },
+                                    "V": {
+                                      "shadow": {
+                                        "type": "tys",
+                                        "id": "#?K7hA^-KZ3*{bbq^X/|",
+                                        "extraState": ""
+                                      },
+                                      "block": {
+                                        "type": "v",
+                                        "id": "L-Kg(Y!)P{=fc/ynLhay",
+                                        "extraState": {
+                                          "X": 56,
+                                          "L": [
+                                            1,
+                                            2,
+                                            3
+                                          ],
+                                          "O": [
+                                            "",
+                                            "",
+                                            ""
+                                          ],
+                                          "T": "NewVector",
+                                          "OT": null
+                                        },
+                                        "inputs": {
+                                          "P1": {
+                                            "shadow": {
+                                              "type": "ipf",
+                                              "id": "B/,{tjGfe?YlB?tF7N^A",
+                                              "fields": {
+                                                "V": 0
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "ipf",
+                                              "id": "s5#+0]!:O$2;Z,IZnv}n",
+                                              "fields": {
+                                                "V": 3
+                                              }
+                                            }
+                                          },
+                                          "P2": {
+                                            "shadow": {
+                                              "type": "ipf",
+                                              "id": "^@!XmL#NQBnmUm1@60p/",
+                                              "fields": {
+                                                "V": 0
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "ipf",
+                                              "id": "`awl7b^CeBM):#Q{r-RQ",
+                                              "fields": {
+                                                "V": -20
+                                              }
+                                            }
+                                          },
+                                          "P3": {
+                                            "shadow": {
+                                              "type": "ipf",
+                                              "id": "_k.eS%]7u_.MgK!wb|Li",
+                                              "fields": {
+                                                "V": 0
+                                              }
+                                            },
+                                            "block": {
+                                              "type": "ipf",
+                                              "id": "H-l}KniRK%[zM~:p)vbW",
+                                              "fields": {
+                                                "V": 2
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "graphData": {
+    "ownerType": "Global",
+    "componentTypes": "Global",
+    "isStatic": false,
+    "platform": 2
+  },
+  "variables": []
+}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}

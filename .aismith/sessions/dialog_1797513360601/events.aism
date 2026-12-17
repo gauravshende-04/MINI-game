@@ -1,0 +1,18 @@
+aism-record: 1
+type: message
+index: 0
+role: user
+content-kind: text
+memory-summary: false
+payload-bytes: 2
+
+hi
+aism-record: 1
+type: message
+index: 1
+role: assistant
+content-kind: text
+memory-summary: false
+payload-bytes: 35
+
+Hi! What would you like to work on?

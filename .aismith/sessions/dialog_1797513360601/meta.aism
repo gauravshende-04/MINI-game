@@ -1,0 +1,31 @@
+aism-record: 1
+type: meta
+id: dialog_1797513360601
+display-name: %E7%AE%80%E5%8D%95%E9%97%AE%E5%80%99
+created-at: 1797513360601
+updated-at: 1797513479287
+service-type: codex-agent
+model: gpt-6-luna
+reasoning-effort: xhigh
+backend-runtime: codex-agent
+codex-thread-id: 01a28425-388e-7083-9dcb-b43a558cce77
+message-count: 2
+memory-count: 0
+message-signature: 54d61e58
+memory-signature: 811c9dc5
+deleted: false
+total-prompt-tokens: 11984
+total-completion-tokens: 43
+total-tokens: 12027
+total-cache-hit-tokens: 9216
+call-count: 1
+max-context-tokens: 0
+last-prompt-tokens: 11984
+last-completion-tokens: 43
+last-cache-hit-tokens: 9216
+last-cache-miss-tokens: 2768
+last-reasoning-tokens: 27
+last-total-tokens: 12027
+payload-bytes: 0
+
+

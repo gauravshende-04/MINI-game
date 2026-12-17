@@ -6,10 +6,189 @@
   "_entityId": "8BFVTJE4",
   "children": [],
   "prefabVariant": null,
-  "activeValue": null,
-  "unlockedValue": null,
+  "activeValue": {
+    "selfValue": true,
+    "valueTag": "activeValue"
+  },
+  "unlockedValue": {
+    "selfValue": true,
+    "valueTag": "unlockedValue"
+  },
   "editorLockValue": false,
   "editorVisibleValue": true,
-  "TypeDefines": {}
+  "TypeDefines": {
+    "Global": {
+      "label": "Global",
+      "name": "Global",
+      "bases": [
+        "Entity"
+      ],
+      "ecaScripts": [],
+      "typeID": 11,
+      "PropDefines": [
+        {
+          "propID": 100022,
+          "name": "GameState",
+          "label": "GameState",
+          "type": "Int",
+          "value": 0,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100023,
+          "name": "RoundNum",
+          "label": "RoundNum",
+          "type": "Int",
+          "value": 1,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100024,
+          "name": "Timer",
+          "label": "Timer",
+          "type": "Int",
+          "value": 10,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100025,
+          "name": "WinTarget",
+          "label": "WinTarget",
+          "type": "Int",
+          "value": 3,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100026,
+          "name": "P1_Pick",
+          "label": "P1_Pick",
+          "type": "Int",
+          "value": 0,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100027,
+          "name": "P2_Pick",
+          "label": "P2_Pick",
+          "type": "Int",
+          "value": 0,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100028,
+          "name": "P1_Ready",
+          "label": "P1_Ready",
+          "type": "Bool",
+          "value": false,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100029,
+          "name": "P2_Ready",
+          "label": "P2_Ready",
+          "type": "Bool",
+          "value": false,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100030,
+          "name": "P1_Wins",
+          "label": "P1_Wins",
+          "type": "Int",
+          "value": 0,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100031,
+          "name": "P2_Wins",
+          "label": "P2_Wins",
+          "type": "Int",
+          "value": 0,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100032,
+          "name": "P1_Player",
+          "label": "P1_Player",
+          "type": "Player",
+          "value": null,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100033,
+          "name": "P2_Player",
+          "label": "P2_Player",
+          "type": "Player",
+          "value": null,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        },
+        {
+          "propID": 100034,
+          "name": "TimerRunning",
+          "label": "TimerRunning",
+          "type": "Bool",
+          "value": false,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        }
+      ],
+      "IsPartial": true
+    },
+    "Player": {
+      "label": "Player",
+      "name": "Player",
+      "bases": [
+        "FightingEntity",
+        "ScoreableEntity",
+        "RankableEntity",
+        "Visibility",
+        "BuffableEntity",
+        "FormulableEntity",
+        "AnimationControllerAble",
+        "AvatarAble"
+      ],
+      "ecaScripts": [],
+      "typeID": 14,
+      "PropDefines": [
+        {
+          "propID": 100035,
+          "name": "MyHud",
+          "label": "MyHud",
+          "type": "CustomHud",
+          "value": null,
+          "observable": false,
+          "autoStorage": false,
+          "disabledType": true
+        }
+      ],
+      "IsPartial": true
+    }
+  },
+  "DeletedPropDefines": {}
 }
-//"{FE:{"v":"0.1.2974255","c":{"FF":4404},"s":100}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}

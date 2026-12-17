@@ -18,7 +18,7 @@
   "editorVisibleValue": true,
   "modId": 39,
   "DisableReconnect": false,
-  "RecommendStartGameNumber": 4,
+  "RecommendStartGameNumber": 2,
   "EnableHalfwayJoin": false,
   "EnableHalfwayJoinEffectTime": true,
   "HalfwayJoinEffectTime": 120,
@@ -53,10 +53,35 @@
     "Entity": {},
     "Component": {}
   },
-  "globalGraphs": [],
+  "globalGraphs": [
+    {
+      "fileId": "kixqljtnkxc-mxqj0j9g-fijda5d0gv",
+      "filePath": "Assets\\ECA\\ECA_MatchLoop.eca",
+      "_tag": {
+        "type": "GFileRefer"
+      },
+      "fileType": "eca"
+    },
+    {
+      "fileId": "mcg73j2rdub-mxqj0jkp-0m6s0x65u2h",
+      "filePath": "Assets\\ECA\\ECA_RevealAndJudge.eca",
+      "_tag": {
+        "type": "GFileRefer"
+      },
+      "fileType": "eca"
+    },
+    {
+      "fileId": "rpvb37hp82-mxqj0jqf-rvlvlveqjmr",
+      "filePath": "Assets\\ECA\\ECA_GameOverRematch.eca",
+      "_tag": {
+        "type": "GFileRefer"
+      },
+      "fileType": "eca"
+    }
+  ],
   "_entityName": "T_43_YU_WS_MODULE_GLOBAL",
   "ReduceLogicFrame": false,
   "CustomMatchResult": true,
   "showSwitch": false
 }
-//"{FE:{"v":"0.0.0","c":{"FF":4701},"s":100}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}

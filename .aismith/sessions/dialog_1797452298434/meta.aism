@@ -1,0 +1,31 @@
+aism-record: 1
+type: meta
+id: dialog_1797452298434
+display-name: %E5%AE%8C%E5%96%84%20HUD%20%E5%B8%83%E5%B1%80%E3%80%81%E7%8E%A9%E5%AE%B6%E5%88%9D%E5%A7%8B%E5%8C%96%E4%B8%8E%E6%8C%89%E9%92%AE%E4%BA%A4%E4%BA%92
+created-at: 1797452298434
+updated-at: 1797452317556
+service-type: codex-agent
+model: gpt-6-luna
+reasoning-effort: xhigh
+backend-runtime: codex-agent
+codex-thread-id: 01a28081-7b15-73e3-bbd6-b23fec9e1391
+message-count: 4
+memory-count: 0
+message-signature: 51a4733
+memory-signature: 811c9dc5
+deleted: false
+total-prompt-tokens: 26830
+total-completion-tokens: 505
+total-tokens: 27335
+total-cache-hit-tokens: 21293
+call-count: 1
+max-context-tokens: 0
+last-prompt-tokens: 26830
+last-completion-tokens: 505
+last-cache-hit-tokens: 21293
+last-cache-miss-tokens: 5537
+last-reasoning-tokens: 343
+last-total-tokens: 27335
+payload-bytes: 0
+
+

@@ -1,0 +1,26 @@
+{
+  "_entityName": "FE_39_M_DATA",
+  "_tag": {
+    "type": "ff.DataStorage"
+  },
+  "_entityId": "eCrk4Rel",
+  "children": [],
+  "prefabVariant": null,
+  "activeValue": null,
+  "unlockedValue": null,
+  "editorLockValue": false,
+  "editorVisibleValue": true,
+  "modId": 31,
+  "storageOpen": true,
+  "checkPlayerMatchState": false,
+  "rankSheets": [],
+  "dataSheets": [],
+  "dataSheetsClient": [],
+  "statisticalSheets": [],
+  "multicolumnSheets": [],
+  "multicolumnSheetsClient": [],
+  "codeRedemptionSheets": [],
+  "codeIssuanceSheets": [],
+  "craftlandLeadboard": null
+}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}

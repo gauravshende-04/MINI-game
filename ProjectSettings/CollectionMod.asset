@@ -1,0 +1,20 @@
+{
+  "_entityName": "Collection模组",
+  "_tag": {
+    "type": "ff.collection"
+  },
+  "_entityId": "G9ZTSjLX",
+  "children": [],
+  "prefabVariant": null,
+  "activeValue": null,
+  "unlockedValue": null,
+  "editorLockValue": false,
+  "editorVisibleValue": true,
+  "modId": 17,
+  "modOpen": true,
+  "enable3PSync": false,
+  "fashionTabSwitch": false,
+  "emoteTabSwitch": false,
+  "weaponSkinTabSwitch": false
+}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}

@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "fileAccess": {
+    "read": {
+      "extraDirs": [
+        "C:\\Users\\G1\\Desktop\\MINI game"
+      ]
+    },
+    "write": {
+      "extraDirs": [],
+      "allowEditorAssets": true,
+      "allowMetaFiles": true
+    }
+  },
+  "tools": {
+    "apply_patch": {
+      "enabled": true,
+      "kind": "structured",
+      "policy": {},
+      "grantedAt": 1797424517613
+    },
+    "fccompile": {
+      "enabled": true,
+      "kind": "structured",
+      "policy": {},
+      "grantedAt": 1797424518303
+    },
+    "polyhaven": {
+      "enabled": true,
+      "kind": "structured",
+      "policy": {
+        "networkTermsAccepted": true
+      },
+      "grantedAt": 1797424519778
+    },
+    "web_fetch": {
+      "enabled": true,
+      "kind": "structured",
+      "policy": {
+        "allowedHttpHosts": [],
+        "allowLocalhost": true,
+        "allowCookies": false
+      },
+      "grantedAt": 1797424520979
+    },
+    "file-read": {
+      "enabled": true,
+      "kind": "shellCommand",
+      "policy": {},
+      "grantedAt": 1797424524766
+    },
+    "text-search": {
+      "enabled": true,
+      "kind": "shellCommand",
+      "policy": {},
+      "grantedAt": 1797424525381
+    },
+    "git": {
+      "enabled": true,
+      "kind": "shellCommand",
+      "policy": {
+        "allowedSubcommands": [
+          "status",
+          "diff",
+          "log",
+          "show"
+        ]
+      },
+      "grantedAt": 1797424527666
+    },
+    "rm": {
+      "enabled": true,
+      "kind": "shellCommand",
+      "policy": {},
+      "grantedAt": 1797424528468
+    },
+    "cp": {
+      "enabled": true,
+      "kind": "shellCommand",
+      "policy": {},
+      "grantedAt": 1797424529105
+    }
+  }
+}

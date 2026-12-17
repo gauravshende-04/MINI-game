@@ -1,0 +1,23 @@
+{
+  "_entityName": "",
+  "_tag": {
+    "type": "FileStateRecord"
+  },
+  "_entityId": "tq4dGdlf",
+  "fileState": {
+    "ew30utg8hd7-lw7lj2ed-m7knbltuzlg": {
+      "viewState": {
+        "x": 60.123878479003906,
+        "y": 43.8354377746582,
+        "z": 72.22967529296875
+      },
+      "rotationState": {
+        "x": 25.000001907348633,
+        "y": 220,
+        "z": 0
+      }
+    }
+  },
+  "children": []
+}
+//"{FE:{"v":"1.20.4813431","c":{"FF":5001},"s":100}
